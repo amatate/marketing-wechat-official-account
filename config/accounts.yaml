@@ -1,0 +1,6 @@
+accounts:
+  - name: AI寒武纪
+  - name: 赛博禅心
+  - name: 新智元
+  # 单号测试示例（也可用 fetch --accounts 中国电力报 临时覆盖）
+  - name: 中国电力报

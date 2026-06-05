@@ -1,0 +1,14 @@
+state/
+output/
+cache/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+*.zip
+
+# 勿提交凭证
+.wechat_draft_config.json
+.env
