@@ -19,7 +19,9 @@ zip -r "$ZIP" "$NAME" \
   -x "$NAME/output/*" \
   -x "$NAME/cache/*" \
   -x "$NAME/.pytest_cache/*" \
-  -x "$NAME/**/__pycache__/*" \
+  -x "$NAME/__pycache__/*" \
+  -x "$NAME/*/__pycache__/*" \
+  -x "$NAME/*/*/__pycache__/*" \
   -x "$NAME/**/*.pyc" \
   -x "$NAME/dist/*" \
   -x "$NAME/.DS_Store"
